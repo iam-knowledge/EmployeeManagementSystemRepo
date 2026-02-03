@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Registration Confirmation";
+    var email = ViewData["Email"] as string;
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-8 text-center">
+        <div class="card shadow">
+            <div class="card-header bg-info text-white">
+                <h2 class="mb-0"><i class="bi bi-envelope me-2"></i>Check Your Email</h2>
+            </div>
+            <div class="card-body p-5">
+                <div class="mb-4">
+                    <i class="bi bi-envelope-check" style="font-size: 5rem; color: #0dcaf0;"></i>
+                </div>
+
+                <h3 class="text-info mb-3">Registration Successful!</h3>
+
+                <p class="lead mb-4">
+                    Thank you for registering. We've sent a confirmation email to <strong>@email</strong>.
+                    Please check your inbox and click the confirmation link to activate your account.
+                </p>
+
+                @if (TempData["SuccessMessage"] != null)
+                {
+                    <div class="alert alert-success">
+                        @TempData["SuccessMessage"]
+                    </div>
+                }
+
+                <div class="alert alert-warning">
+                    <h5 class="alert-heading"><i class="bi bi-exclamation-triangle me-2"></i>Important</h5>
+                    <ul class="mb-0 text-start">
+                        <li>Check your spam folder if you don't see the email</li>
+                        <li>The confirmation link expires in 24 hours</li>
+                        <li>You must confirm your email before logging in</li>
+                    </ul>
+                </div>
+
+                <div class="mt-4">
+                    <a asp-action="Login" class="btn btn-outline-secondary btn-lg me-3">
+                        <i class="bi bi-box-arrow-in-right me-1"></i>Back to Login
+                    </a>
+                    <a asp-action="ResendEmailConfirmation" class="btn btn-info btn-lg">
+                        <i class="bi bi-envelope-plus me-1"></i>Resend Confirmation Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
