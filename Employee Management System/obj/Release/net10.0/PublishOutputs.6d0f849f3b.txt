@@ -6,7 +6,10 @@ C:\C# projects\Employee Management System\Employee Management System\obj\Release
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Employee Management System.pdb
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Azure.Core.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Azure.Identity.dll
+C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\BCI.Extensions.Core.dll
+C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\BCI.Extensions.Mailkit.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Humanizer.dll
+C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\MailKit.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Microsoft.AspNetCore.Identity.UI.dll
@@ -53,6 +56,7 @@ C:\C# projects\Employee Management System\Employee Management System\obj\Release
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\MimeKit.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Mono.TextTemplating.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\Newtonsoft.Json.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\NuGet.Common.dll
@@ -64,6 +68,7 @@ C:\C# projects\Employee Management System\Employee Management System\obj\Release
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\NuGet.ProjectModel.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\NuGet.Protocol.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\NuGet.Versioning.dll
+C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\BouncyCastle.Crypto.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\SQLitePCLRaw.batteries_v2.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\SQLitePCLRaw.core.dll
 C:\C# projects\Employee Management System\Employee Management System\obj\Release\net10.0\PubTmp\Out\SQLitePCLRaw.provider.e_sqlite3.dll

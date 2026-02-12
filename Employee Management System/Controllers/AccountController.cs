@@ -10,6 +10,7 @@ using System.ComponentModel.DataAnnotations;
 using System.Security.Claims;
 using System.Text.Encodings.Web;
 
+
 namespace Employee_Management_System.Controllers
 {
     public class AccountController : Controller
@@ -19,19 +20,25 @@ namespace Employee_Management_System.Controllers
         private readonly ILogger<AccountController> _logger;
         private readonly RoleManager<IdentityRole> _roleManager;
         private readonly IEmailSender _emailSender;
+        private readonly IWebHostEnvironment _webHostEnvironment;
+        private readonly IAvatarService _avatarService;
 
         public AccountController(
             UserManager<ApplicationUser> userManager,
             SignInManager<ApplicationUser> signInManager,
             ILogger<AccountController> logger,
             RoleManager<IdentityRole> roleManager,
-            IEmailSender emailSender)
+            IEmailSender emailSender,
+            IWebHostEnvironment webHostEnvironment,
+            IAvatarService avatarService)
         {
             _userManager = userManager;
             _signInManager = signInManager;
             _logger = logger;
             _roleManager = roleManager;
             _emailSender = emailSender;
+            _webHostEnvironment = webHostEnvironment;
+            _avatarService = avatarService;
         }
 
         // GET: Account/Login
@@ -331,13 +338,14 @@ namespace Employee_Management_System.Controllers
 
         // GET: Account/Profile
         [Authorize]
+        [HttpGet]
         public async Task<IActionResult> Profile()
         {
             var user = await _userManager.GetUserAsync(User);
 
             if (user == null)
             {
-                return RedirectToAction("Login");
+                return NotFound($"Unable to load user with ID '{_userManager.GetUserId(User)}'.");
             }
 
             var roles = await _userManager.GetRolesAsync(user);
@@ -346,18 +354,224 @@ namespace Employee_Management_System.Controllers
             {
                 FirstName = user.FirstName,
                 LastName = user.LastName,
-                Email = user.Email,
-                UserName = user.UserName,
-                Roles = roles.ToList(),
+                Email = user.Email ?? string.Empty,
+                UserName = user.UserName ?? string.Empty,
                 PhoneNumber = user.PhoneNumber,
                 CreatedAt = user.CreatedAt,
                 EmailConfirmed = user.EmailConfirmed,
-                LastLogin = user.LastLogin
+                LastLogin = user.LastLogin,
+                Roles = roles.ToList(),
+                ProfileImagePath = user.ProfileImagePath,
+                UseCustomImage = user.UseCustomImage,
+                AvatarUrl = _avatarService.GenerateAvatarUrl(user.FirstName, user.LastName, user.Email)
             };
 
             return View(model);
         }
 
+    
+
+        [HttpGet]
+        public async Task<IActionResult> EditProfile()
+        {
+            var user = await _userManager.GetUserAsync(User);
+
+            if (user == null)
+            {
+                return NotFound($"Unable to load user with ID '{_userManager.GetUserId(User)}'.");
+            }
+
+            var model = new EditProfileViewModel
+            {
+                FirstName = user.FirstName,
+                LastName = user.LastName,
+                PhoneNumber = user.PhoneNumber,
+                CurrentProfileImagePath = user.ProfileImagePath,
+                UseCustomImage = user.UseCustomImage,
+                AvatarUrl = _avatarService.GenerateAvatarUrl(user.FirstName, user.LastName, user.Email)
+            };
+
+            return View(model);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> EditProfile(EditProfileViewModel model)
+        {
+            if (!ModelState.IsValid)
+            {
+                model.AvatarUrl = _avatarService.GenerateAvatarUrl(model.FirstName, model.LastName);
+                return View(model);
+            }
+
+            var user = await _userManager.GetUserAsync(User);
+
+            if (user == null)
+            {
+                return NotFound($"Unable to load user with ID '{_userManager.GetUserId(User)}'.");
+            }
+
+            // Update basic info
+            user.FirstName = model.FirstName;
+            user.LastName = model.LastName;
+            user.PhoneNumber = model.PhoneNumber;
+
+            // Handle image removal
+            if (model.RemoveImage)
+            {
+                // Delete custom image if exists
+                if (!string.IsNullOrEmpty(user.ProfileImagePath))
+                {
+                    var oldFilePath = Path.Combine(_webHostEnvironment.WebRootPath,
+                        user.ProfileImagePath.TrimStart('/').Replace('/', Path.DirectorySeparatorChar));
+
+                    if (System.IO.File.Exists(oldFilePath))
+                    {
+                        System.IO.File.Delete(oldFilePath);
+                    }
+
+                    user.ProfileImagePath = null;
+                    user.UseCustomImage = false;
+                }
+            }
+            // Handle new image upload
+            else if (model.ProfileImage != null && model.ProfileImage.Length > 0)
+            {
+                // Validate file
+                var allowedExtensions = new[] { ".jpg", ".jpeg", ".png", ".gif" };
+                var fileExtension = Path.GetExtension(model.ProfileImage.FileName).ToLowerInvariant();
+
+                if (!allowedExtensions.Contains(fileExtension))
+                {
+                    ModelState.AddModelError("ProfileImage", "Please upload a valid image file (jpg, jpeg, png, or gif)");
+                    model.AvatarUrl = _avatarService.GenerateAvatarUrl(model.FirstName, model.LastName);
+                    return View(model);
+                }
+
+                if (model.ProfileImage.Length > 5 * 1024 * 1024)
+                {
+                    ModelState.AddModelError("ProfileImage", "File size cannot exceed 5MB");
+                    model.AvatarUrl = _avatarService.GenerateAvatarUrl(model.FirstName, model.LastName);
+                    return View(model);
+                }
+
+                // Create uploads directory
+                var uploadsFolder = Path.Combine(_webHostEnvironment.WebRootPath, "uploads", "profiles");
+                Directory.CreateDirectory(uploadsFolder);
+
+                // Generate unique filename with user ID for easier management
+                var userId = await _userManager.GetUserIdAsync(user);
+                var uniqueFileName = $"{userId}_{DateTime.Now:yyyyMMddHHmmss}{fileExtension}";
+                var filePath = Path.Combine(uploadsFolder, uniqueFileName);
+
+                // Delete old custom image if exists
+                if (!string.IsNullOrEmpty(user.ProfileImagePath))
+                {
+                    var oldFilePath = Path.Combine(_webHostEnvironment.WebRootPath,
+                        user.ProfileImagePath.TrimStart('/').Replace('/', Path.DirectorySeparatorChar));
+
+                    if (System.IO.File.Exists(oldFilePath))
+                    {
+                        System.IO.File.Delete(oldFilePath);
+                    }
+                }
+
+                // Save new image
+                using (var fileStream = new FileStream(filePath, FileMode.Create))
+                {
+                    await model.ProfileImage.CopyToAsync(fileStream);
+                }
+
+                // Update user
+                user.ProfileImagePath = $"/uploads/profiles/{uniqueFileName}";
+                user.UseCustomImage = true;
+            }
+            // Handle avatar selection
+            else if (model.UseCustomImage == false)
+            {
+                // User wants to use avatar instead of custom image
+                if (!string.IsNullOrEmpty(user.ProfileImagePath))
+                {
+                    // Delete custom image
+                    var oldFilePath = Path.Combine(_webHostEnvironment.WebRootPath,
+                        user.ProfileImagePath.TrimStart('/').Replace('/', Path.DirectorySeparatorChar));
+
+                    if (System.IO.File.Exists(oldFilePath))
+                    {
+                        System.IO.File.Delete(oldFilePath);
+                    }
+
+                    user.ProfileImagePath = null;
+                }
+
+                user.UseCustomImage = false;
+            }
+
+            var result = await _userManager.UpdateAsync(user);
+
+            if (result.Succeeded)
+            {
+                TempData["SuccessMessage"] = "Your profile has been updated successfully.";
+                return RedirectToAction(nameof(Profile));
+            }
+
+            foreach (var error in result.Errors)
+            {
+                ModelState.AddModelError(string.Empty, error.Description);
+            }
+
+            model.AvatarUrl = _avatarService.GenerateAvatarUrl(model.FirstName, model.LastName);
+            return View(model);
+        }
+        
+
+        [HttpGet]
+        public IActionResult ChangePassword()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> ChangePassword(ChangePasswordViewModel model)
+        {
+            if (!ModelState.IsValid)
+            {
+                return View(model);
+            }
+
+            // Get the current user
+            var user = await _userManager.GetUserAsync(User);
+
+            if (user == null)
+            {
+                return NotFound($"Unable to load user with ID '{_userManager.GetUserId(User)}'.");
+            }
+
+            // Change the password
+            var changePasswordResult = await _userManager.ChangePasswordAsync(user,
+                model.CurrentPassword, model.NewPassword);
+
+            if (changePasswordResult.Succeeded)
+            {
+                // Update security stamp to invalidate existing cookies
+                await _userManager.UpdateSecurityStampAsync(user);
+
+                // Sign in the user with the new password
+                await _signInManager.RefreshSignInAsync(user);
+
+                TempData["SuccessMessage"] = "Your password has been changed successfully.";
+                return RedirectToAction(nameof(Profile));
+            }
+
+            // If change failed, add errors to ModelState
+            foreach (var error in changePasswordResult.Errors)
+            {
+                ModelState.AddModelError(string.Empty, error.Description);
+            }
+
+            return View(model);
+        }
         // Helper method to send confirmation email
         private async Task SendConfirmationEmailAsync(ApplicationUser user, string confirmationLink)
         {

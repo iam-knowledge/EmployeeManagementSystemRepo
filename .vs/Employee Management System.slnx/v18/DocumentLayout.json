@@ -3,16 +3,60 @@
   "WorkspaceRootPath": "C:\\C# projects\\Employee Management System\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\employee management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\employee management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\services\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\services\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\services\\avatar helper service\\iavatarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\services\\avatar helper service\\iavatarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\services\\avatar helper service\\avatarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\services\\avatar helper service\\avatarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\editprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\editprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\services\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\services\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -71,10 +115,6 @@
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -85,18 +125,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -147,14 +175,6 @@
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -165,10 +185,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\models\\editprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\models\\editprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -183,15 +199,15 @@
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\employee management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\employee management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\migrations\\20260203115559_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\migrations\\20260203115559_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|c:\\c# projects\\employee management system\\employee management system\\migrations\\20260212090200_profiledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951686FD-C298-5F8D-F13C-6F689C94E78B}|Employee Management System\\Employee Management System.csproj|solutionrelative:employee management system\\migrations\\20260212090200_profiledetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -201,7 +217,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -217,44 +233,177 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "Employee Management System\\Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T06:46:49.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Program.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Program.cs",
+              "RelativeToolTip": "Employee Management System\\Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwFYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T11:32:55.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditProfileViewModel.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\EditProfileViewModel.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Models\\EditProfileViewModel.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\EditProfileViewModel.cs",
+              "RelativeToolTip": "Employee Management System\\Models\\EditProfileViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T06:21:58.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Employee Management System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Employee Management System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAAOUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T12:46:32.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Employee Management System.csproj",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Employee Management System.csproj",
+              "RelativeDocumentMoniker": "Employee Management System\\Employee Management System.csproj",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Employee Management System.csproj",
+              "RelativeToolTip": "Employee Management System\\Employee Management System.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-27T12:53:19.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAvatarService.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\Avatar Helper Service\\IAvatarService.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Services\\Avatar Helper Service\\IAvatarService.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\Avatar Helper Service\\IAvatarService.cs",
+              "RelativeToolTip": "Employee Management System\\Services\\Avatar Helper Service\\IAvatarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:11:04.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Controllers\\AccountController.cs",
               "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Controllers\\AccountController.cs",
               "RelativeToolTip": "Employee Management System\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAACABAAAAAAAAAAAIwGwBAABGAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAzwBcAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T12:17:59.948Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-27T12:17:59.948Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EmailTemplates.cs",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\EmailTemplates.cs",
-              "RelativeDocumentMoniker": "Employee Management System\\Services\\EmailTemplates.cs",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\EmailTemplates.cs",
-              "RelativeToolTip": "Employee Management System\\Services\\EmailTemplates.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAABAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "AvatarService.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\Avatar Helper Service\\AvatarService.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Services\\Avatar Helper Service\\AvatarService.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\Avatar Helper Service\\AvatarService.cs",
+              "RelativeToolTip": "Employee Management System\\Services\\Avatar Helper Service\\AvatarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T12:23:57.345Z"
+              "WhenOpened": "2026-02-12T08:10:40.753Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SmtpSettings.cs",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\SmtpSettings.cs",
-              "RelativeDocumentMoniker": "Employee Management System\\Services\\SmtpSettings.cs",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\SmtpSettings.cs",
-              "RelativeToolTip": "Employee Management System\\Services\\SmtpSettings.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "DocumentIndex": 51,
+              "Title": "20260212090200_ProfileDetails.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Migrations\\20260212090200_ProfileDetails.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Migrations\\20260212090200_ProfileDetails.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Migrations\\20260212090200_ProfileDetails.cs",
+              "RelativeToolTip": "Employee Management System\\Migrations\\20260212090200_ProfileDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T12:13:12.817Z"
+              "WhenOpened": "2026-02-12T09:02:01.126Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Models\\ProfileViewModel.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ProfileViewModel.cs",
+              "RelativeToolTip": "Employee Management System\\Models\\ProfileViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T06:21:27.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Employee Management System\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T06:26:06.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\EditProfile.cshtml",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\EditProfile.cshtml",
+              "RelativeToolTip": "Employee Management System\\Views\\Account\\EditProfile.cshtml",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAAAMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T06:47:16.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "Employee Management System\\Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-03T06:47:43.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Dockerfile",
+              "RelativeDocumentMoniker": "Employee Management System\\Dockerfile",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Dockerfile",
+              "RelativeToolTip": "Employee Management System\\Dockerfile",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-03T13:55:38.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "SmtpEmailSender.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\SmtpEmailSender.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Services\\SmtpEmailSender.cs",
@@ -266,19 +415,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\appsettings.json",
-              "RelativeDocumentMoniker": "Employee Management System\\appsettings.json",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\appsettings.json",
-              "RelativeToolTip": "Employee Management System\\appsettings.json",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-27T12:28:06.019Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 17,
               "Title": "IEmailSender.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\IEmailSender.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Services\\IEmailSender.cs",
@@ -290,19 +427,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Program.cs",
-              "RelativeDocumentMoniker": "Employee Management System\\Program.cs",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Program.cs",
-              "RelativeToolTip": "Employee Management System\\Program.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAQwFUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-27T11:32:55.255Z"
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\appsettings.json",
+              "RelativeDocumentMoniker": "Employee Management System\\appsettings.json",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\appsettings.json",
+              "RelativeToolTip": "Employee Management System\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T12:28:06.019Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Services\\SmtpSettings.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\SmtpSettings.cs",
+              "RelativeToolTip": "Employee Management System\\Services\\SmtpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T12:13:12.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmailTemplates.cs",
+              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\EmailTemplates.cs",
+              "RelativeDocumentMoniker": "Employee Management System\\Services\\EmailTemplates.cs",
+              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Services\\EmailTemplates.cs",
+              "RelativeToolTip": "Employee Management System\\Services\\EmailTemplates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T12:23:57.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "ResendEmailConfirmation.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ResendEmailConfirmation.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ResendEmailConfirmation.cshtml",
@@ -314,7 +475,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 19,
               "Title": "ResendEmailConfirmationViewModel.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ResendEmailConfirmationViewModel.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Models\\ResendEmailConfirmationViewModel.cs",
@@ -326,7 +487,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 22,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\Login.cshtml",
@@ -338,7 +499,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 50,
               "Title": "20260203115559_InitialCreate.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Migrations\\20260203115559_InitialCreate.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Migrations\\20260203115559_InitialCreate.cs",
@@ -350,7 +511,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 21,
               "Title": "20260203092619_UserInfoUpdate.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Migrations\\20260203092619_UserInfoUpdate.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Migrations\\20260203092619_UserInfoUpdate.cs",
@@ -362,7 +523,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 20,
               "Title": "20260203094823_InitialCreate.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Migrations\\20260203094823_InitialCreate.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Migrations\\20260203094823_InitialCreate.cs",
@@ -374,7 +535,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 23,
               "Title": "Lockout.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\Lockout.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\Lockout.cshtml",
@@ -386,7 +547,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 24,
               "Title": "RegisterConfirmation.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\RegisterConfirmation.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\RegisterConfirmation.cshtml",
@@ -398,7 +559,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 25,
               "Title": "ResetPassword.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ResetPassword.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ResetPassword.cshtml",
@@ -410,7 +571,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 26,
               "Title": "ConfirmEmailError.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ConfirmEmailError.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ConfirmEmailError.cshtml",
@@ -422,7 +583,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 27,
               "Title": "ConfirmEmail.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ConfirmEmail.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ConfirmEmail.cshtml",
@@ -434,7 +595,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 29,
               "Title": "LoginViewModel.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\LoginViewModel.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Models\\LoginViewModel.cs",
@@ -446,7 +607,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 28,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Data\\AppDbContext.cs",
@@ -458,19 +619,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ApplicationUser.cs",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ApplicationUser.cs",
-              "RelativeDocumentMoniker": "Employee Management System\\Models\\ApplicationUser.cs",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ApplicationUser.cs",
-              "RelativeToolTip": "Employee Management System\\Models\\ApplicationUser.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAxwBoAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T06:26:06.423Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 30,
               "Title": "RegisterViewModel.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\RegisterViewModel.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Models\\RegisterViewModel.cs",
@@ -482,43 +631,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "ProfileViewModel.cs",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ProfileViewModel.cs",
-              "RelativeDocumentMoniker": "Employee Management System\\Models\\ProfileViewModel.cs",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ProfileViewModel.cs",
-              "RelativeToolTip": "Employee Management System\\Models\\ProfileViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAwAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T06:21:27.538Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Employee Management System\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Employee Management System\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAuwC4AAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-27T12:46:32.347Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Profile.cshtml",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\Profile.cshtml",
-              "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\Profile.cshtml",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\Profile.cshtml",
-              "RelativeToolTip": "Employee Management System\\Views\\Account\\Profile.cshtml",
-              "ViewState": "AgIAADYAAAAAAAAAAAAAAHAAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-03T06:46:49.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 31,
               "Title": "AccessDenied.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\AccessDenied.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\AccessDenied.cshtml",
@@ -530,7 +643,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 34,
               "Title": "20260203080852_InitialCreate.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Migrations\\20260203080852_InitialCreate.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Migrations\\20260203080852_InitialCreate.cs",
@@ -542,7 +655,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 32,
               "Title": "_Layout.cshtml.css",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Shared\\_Layout.cshtml.css",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Shared\\_Layout.cshtml.css",
@@ -554,7 +667,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 33,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Controllers\\HomeController.cs",
@@ -566,7 +679,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 35,
               "Title": "ChangePasswordViewModel.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ChangePasswordViewModel.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Models\\ChangePasswordViewModel.cs",
@@ -578,7 +691,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 40,
               "Title": "Register.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\Register.cshtml",
@@ -590,7 +703,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 38,
               "Title": "about.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Home\\about.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Home\\about.cshtml",
@@ -602,7 +715,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 37,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Home\\Index.cshtml",
@@ -614,7 +727,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 36,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Home\\Privacy.cshtml",
@@ -626,7 +739,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 39,
               "Title": "ResetPasswordConfirmation.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ResetPasswordConfirmation.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ResetPasswordConfirmation.cshtml",
@@ -638,7 +751,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 41,
               "Title": "ForgotPasswordConfirmation.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ForgotPasswordConfirmation.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ForgotPasswordConfirmation.cshtml",
@@ -650,7 +763,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 42,
               "Title": "ForgotPassword.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ForgotPassword.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ForgotPassword.cshtml",
@@ -662,31 +775,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "EditProfile.cshtml",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\EditProfile.cshtml",
-              "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\EditProfile.cshtml",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\EditProfile.cshtml",
-              "RelativeToolTip": "Employee Management System\\Views\\Account\\EditProfile.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-03T06:47:16.679Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "ChangePassword.cshtml",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ChangePassword.cshtml",
-              "RelativeDocumentMoniker": "Employee Management System\\Views\\Account\\ChangePassword.cshtml",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Account\\ChangePassword.cshtml",
-              "RelativeToolTip": "Employee Management System\\Views\\Account\\ChangePassword.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-03T06:47:43.722Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 43,
               "Title": "ResetPasswordViewModel.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ResetPasswordViewModel.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Models\\ResetPasswordViewModel.cs",
@@ -698,7 +787,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 44,
               "Title": "ForgotPasswordViewModel.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ForgotPasswordViewModel.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Models\\ForgotPasswordViewModel.cs",
@@ -710,7 +799,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 45,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Models\\ErrorViewModel.cs",
@@ -722,19 +811,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "EditProfileViewModel.cs",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\EditProfileViewModel.cs",
-              "RelativeDocumentMoniker": "Employee Management System\\Models\\EditProfileViewModel.cs",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Models\\EditProfileViewModel.cs",
-              "RelativeToolTip": "Employee Management System\\Models\\EditProfileViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T06:21:58.028Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 46,
               "Title": "EmployeesController.cs",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Controllers\\EmployeesController.cs",
               "RelativeDocumentMoniker": "Employee Management System\\Controllers\\EmployeesController.cs",
@@ -746,7 +823,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 47,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "Employee Management System\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
@@ -758,19 +835,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "Employee Management System.csproj",
-              "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\Employee Management System.csproj",
-              "RelativeDocumentMoniker": "Employee Management System\\Employee Management System.csproj",
-              "ToolTip": "C:\\C# projects\\Employee Management System\\Employee Management System\\Employee Management System.csproj",
-              "RelativeToolTip": "Employee Management System\\Employee Management System.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-27T12:53:19.353Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 48,
               "Title": "ScaffoldingReadMe.txt",
               "DocumentMoniker": "C:\\C# projects\\Employee Management System\\Employee Management System\\ScaffoldingReadMe.txt",
               "RelativeDocumentMoniker": "Employee Management System\\ScaffoldingReadMe.txt",
@@ -782,7 +847,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 49,
               "Title": "Microsoft.VisualStudio.Docker.Compose.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets",
               "RelativeDocumentMoniker": "..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets",

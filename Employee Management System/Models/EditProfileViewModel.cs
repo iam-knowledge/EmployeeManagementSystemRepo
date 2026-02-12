@@ -17,5 +17,12 @@ namespace Employee_Management_System.Models
         [Phone]
         [Display(Name = "Phone Number")]
         public string? PhoneNumber { get; set; }
+
+        // Profile image properties
+        public string? CurrentProfileImagePath { get; set; } // Path to current custom image
+        public string AvatarUrl { get; set; } = string.Empty; // Generated avatar URL
+        public IFormFile? ProfileImage { get; set; }
+        public bool UseCustomImage { get; set; } // Whether to use custom image or avatar
+        public bool RemoveImage { get; set; } // Remove custom image and use avatar
     }
 }

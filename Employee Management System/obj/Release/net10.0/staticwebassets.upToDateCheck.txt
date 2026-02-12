@@ -61,6 +61,7 @@ wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\js\site.js
 wwwroot\favicon.ico
 wwwroot\css\site.css
+wwwroot\uploads\profiles\4f2e36ba-d075-4e2c-aa0e-51002f4fab68_20260212111258.jpg
 C:\C# projects\Employee Management System\Employee Management System\wwwroot\favicon.ico
 C:\C# projects\Employee Management System\Employee Management System\wwwroot\css\site.css
 C:\C# projects\Employee Management System\Employee Management System\wwwroot\js\site.js

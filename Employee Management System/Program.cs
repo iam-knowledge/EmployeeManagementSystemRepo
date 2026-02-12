@@ -83,7 +83,8 @@ namespace Employee_Management_System
             // Register Email Sender
             builder.Services.AddTransient<IEmailSender, SmtpEmailSender>();
 
-
+            // Add this to your Program.cs or Startup.cs
+            builder.Services.AddScoped<IAvatarService, AvatarService>();
 
 
             var app = builder.Build();

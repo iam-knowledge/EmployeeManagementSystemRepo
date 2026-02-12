@@ -61,6 +61,7 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\uploads\profiles\4f2e36ba-d075-4e2c-aa0e-51002f4fab68_20260212111258.jpg
 C:\C# projects\Employee Management System\Employee Management System\wwwroot\lib\jquery\LICENSE.txt
 C:\C# projects\Employee Management System\Employee Management System\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\C# projects\Employee Management System\Employee Management System\wwwroot\lib\jquery\dist\jquery.slim.min.js

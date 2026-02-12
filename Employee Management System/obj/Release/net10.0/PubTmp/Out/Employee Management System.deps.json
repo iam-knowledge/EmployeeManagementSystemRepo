@@ -8,6 +8,7 @@
     ".NETCoreApp,Version=v10.0": {
       "Employee Management System/1.0.0": {
         "dependencies": {
+          "BCI.Extensions.Mailkit": "0.2023.333.955",
           "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore": "10.0.2",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "10.0.2",
           "Microsoft.AspNetCore.Identity.UI": "10.0.2",
@@ -44,6 +45,26 @@
           "lib/net8.0/Azure.Identity.dll": {
             "assemblyVersion": "1.17.1.0",
             "fileVersion": "1.1700.125.56903"
+          }
+        }
+      },
+      "BCI.Extensions.Core/0.2023.333.955": {
+        "runtime": {
+          "lib/net6.0/BCI.Extensions.Core.dll": {
+            "assemblyVersion": "0.2023.333.955",
+            "fileVersion": "0.2023.333.955"
+          }
+        }
+      },
+      "BCI.Extensions.Mailkit/0.2023.333.955": {
+        "dependencies": {
+          "BCI.Extensions.Core": "0.2023.333.955",
+          "MailKit": "2.6.0"
+        },
+        "runtime": {
+          "lib/net6.0/BCI.Extensions.Mailkit.dll": {
+            "assemblyVersion": "0.2023.333.955",
+            "fileVersion": "0.2023.333.955"
           }
         }
       },
@@ -584,6 +605,17 @@
         "resources": {
           "lib/net6.0/zh-Hant/Humanizer.resources.dll": {
             "locale": "zh-Hant"
+          }
+        }
+      },
+      "MailKit/2.6.0": {
+        "dependencies": {
+          "MimeKit": "2.6.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/MailKit.dll": {
+            "assemblyVersion": "2.5.0.0",
+            "fileVersion": "2.6.0.0"
           }
         }
       },
@@ -1641,6 +1673,17 @@
           }
         }
       },
+      "MimeKit/2.6.0": {
+        "dependencies": {
+          "Portable.BouncyCastle": "1.8.5"
+        },
+        "runtime": {
+          "lib/netstandard2.0/MimeKit.dll": {
+            "assemblyVersion": "2.6.0.0",
+            "fileVersion": "2.6.0.0"
+          }
+        }
+      },
       "Mono.TextTemplating/3.0.0": {
         "dependencies": {
           "System.CodeDom": "6.0.0"
@@ -1756,6 +1799,14 @@
           "lib/netstandard2.0/NuGet.Versioning.dll": {
             "assemblyVersion": "6.12.1.1",
             "fileVersion": "6.12.1.1"
+          }
+        }
+      },
+      "Portable.BouncyCastle/1.8.5": {
+        "runtime": {
+          "lib/netstandard2.0/BouncyCastle.Crypto.dll": {
+            "assemblyVersion": "1.8.5.0",
+            "fileVersion": "1.8.5.50"
           }
         }
       },
@@ -2116,6 +2167,20 @@
       "path": "azure.identity/1.17.1",
       "hashPath": "azure.identity.1.17.1.nupkg.sha512"
     },
+    "BCI.Extensions.Core/0.2023.333.955": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-x/qioyVmamY40gh9V7EAJCv0BVdXEEJvE41Mym8ukO7ujgkA1roLD+rbpdocmTZ17FVEOrjL/7BEovu/uESixQ==",
+      "path": "bci.extensions.core/0.2023.333.955",
+      "hashPath": "bci.extensions.core.0.2023.333.955.nupkg.sha512"
+    },
+    "BCI.Extensions.Mailkit/0.2023.333.955": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rqfM5oemicBqVHgNEl+nluP9iPzhT8kqtNvwrJU4GPk2sGNhqGVscHN/2pyvm+qnVwT2pWxdWt+PhUwtLZAykw==",
+      "path": "bci.extensions.mailkit/0.2023.333.955",
+      "hashPath": "bci.extensions.mailkit.0.2023.333.955.nupkg.sha512"
+    },
     "Humanizer/2.14.1": {
       "type": "package",
       "serviceable": true,
@@ -2466,6 +2531,13 @@
       "path": "humanizer.core.zh-hant/2.14.1",
       "hashPath": "humanizer.core.zh-hant.2.14.1.nupkg.sha512"
     },
+    "MailKit/2.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fY2ulWfn5xzulQfqTW66pLOrL26Puzmhl+VsXuqrVBhv5dWFwwKerxQM4HmMwr5Pd/ak9/5xSiFhIeXeD+HC2w==",
+      "path": "mailkit/2.6.0",
+      "hashPath": "mailkit.2.6.0.nupkg.sha512"
+    },
     "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore/10.0.2": {
       "type": "package",
       "serviceable": true,
@@ -2795,6 +2867,13 @@
       "path": "microsoft.visualstudio.web.codegenerators.mvc/10.0.2",
       "hashPath": "microsoft.visualstudio.web.codegenerators.mvc.10.0.2.nupkg.sha512"
     },
+    "MimeKit/2.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-254R07ICLw0mIEhXEcYsALGF7Tgt8mAOfD7lcui1XXBdQGbpj5WFOzx9TojSMPBt2ZRBfolWhoSC9tnTVY7wRw==",
+      "path": "mimekit/2.6.0",
+      "hashPath": "mimekit.2.6.0.nupkg.sha512"
+    },
     "Mono.TextTemplating/3.0.0": {
       "type": "package",
       "serviceable": true,
@@ -2871,6 +2950,13 @@
       "sha512": "sha512-fJ6rFYANDnohFsdpaY79FvrJxI6murmoOxXz6nZlf819F48+IBKMnAIg3oIBRtZq5y498ObMtKnro5IitvizUg==",
       "path": "nuget.versioning/6.12.1",
       "hashPath": "nuget.versioning.6.12.1.nupkg.sha512"
+    },
+    "Portable.BouncyCastle/1.8.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EaCgmntbH1sOzemRTqyXSqYjB6pLH7VCYHhhDYZ59guHSD5qPwhIYa7kfy0QUlmTRt9IXhaXdFhNuBUArp70Ng==",
+      "path": "portable.bouncycastle/1.8.5",
+      "hashPath": "portable.bouncycastle.1.8.5.nupkg.sha512"
     },
     "runtime.native.System.Data.SqlClient.sni/4.4.0": {
       "type": "package",

@@ -25,5 +25,11 @@ namespace Employee_Management_System.Models
 
         [PersonalData]
         public DateTime? LastLogin { get; set; }
+
+        // New property for profile image
+        public string? ProfileImagePath { get; set; }
+
+        // Optional: Store avatar preference
+        public bool UseCustomImage { get; set; }
     }
 }
