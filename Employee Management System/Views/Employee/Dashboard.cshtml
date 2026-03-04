@@ -1,0 +1,393 @@
+﻿<!-- Views/Employee/Dashboard.cshtml -->
+@model IEnumerable<Employee_Management_System.Models.EmployeeDashboardViewModel>
+
+@{
+    ViewData["Title"] = "Employee Dashboard";
+}
+
+<div class="container-fluid">
+    <!-- Statistics Cards -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card text-white bg-primary shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">Total Employees</h6>
+                            <h2 class="mb-0">@ViewBag.TotalEmployees</h2>
+                        </div>
+                        <i class="bi bi-people-fill" style="font-size: 3rem;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-success shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">Active Employees</h6>
+                            <h2 class="mb-0">@ViewBag.ActiveEmployees</h2>
+                        </div>
+                        <i class="bi bi-person-check-fill" style="font-size: 3rem;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-warning shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">Inactive Employees</h6>
+                            <h2 class="mb-0">@ViewBag.InactiveEmployees</h2>
+                        </div>
+                        <i class="bi bi-person-x-fill" style="font-size: 3rem;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-info shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="card-title">New This Month</h6>
+                            <h2 class="mb-0">@ViewBag.RecentEmployees</h2>
+                        </div>
+                        <i class="bi bi-person-plus-fill" style="font-size: 3rem;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">
+                <i class="bi bi-list-ul"></i> Employee Directory
+            </h5>
+            <div class="d-flex gap-2">
+                <a asp-action="Export" class="btn btn-light btn-sm">
+                    <i class="bi bi-download"></i> Export
+                </a>
+                <a asp-action="Create" class="btn btn-light btn-sm">
+                    <i class="bi bi-person-plus"></i> Add New
+                </a>
+            </div>
+        </div>
+
+        <div class="card-body">
+            <!-- Search and Filter Bar -->
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <form asp-action="Dashboard" method="get" class="d-flex">
+                        <div class="input-group">
+                            <input type="text" class="form-control" name="searchString"
+                                   value="@ViewData["CurrentFilter"]" placeholder="Search by name, email...">
+                            <button type="submit" class="btn btn-outline-primary">
+                                <i class="bi bi-search"></i> Search
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="btn-group" role="group">
+                        <a asp-action="Dashboard" asp-route-sortOrder="@ViewData["NameSortParm"]"
+                           class="btn btn-outline-secondary btn-sm">
+                            <i class="bi bi-sort-alpha-down"></i> Sort by Name
+                        </a>
+                        <a asp-action="Dashboard" asp-route-sortOrder="@ViewData["DateSortParm"]"
+                           class="btn btn-outline-secondary btn-sm">
+                            <i class="bi bi-sort-numeric-down"></i> Sort by Date
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    <i class="bi bi-check-circle-fill"></i> @TempData["SuccessMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            <div class="table-responsive">
+                <table class="table table-hover table-striped align-middle" id="employeeTable">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Profile</th>
+                            <th>
+                                <a asp-action="Dashboard" asp-route-sortOrder="@ViewData["NameSortParm"]"
+                                   class="text-decoration-none text-dark">
+                                    Name
+                                    @if (ViewData["CurrentSort"]?.ToString() == "name_desc")
+                                    {
+                                        <i class="bi bi-arrow-down"></i>
+                                    }
+                                    else
+                                    {
+                                        <i class="bi bi-arrow-up"></i>
+                                    }
+                                </a>
+                            </th>
+                            <th>Contact</th>
+                            <th>Roles</th>
+                            <th>
+                                <a asp-action="Dashboard" asp-route-sortOrder="@ViewData["DateSortParm"]"
+                                   class="text-decoration-none text-dark">
+                                    Joined
+                                    @if (ViewData["CurrentSort"]?.ToString() == "Date")
+                                    {
+                                        <i class="bi bi-arrow-up"></i>
+                                    }
+                                    else if (ViewData["CurrentSort"]?.ToString() == "date_desc")
+                                    {
+                                        <i class="bi bi-arrow-down"></i>
+                                    }
+                                </a>
+                            </th>
+                            <th>Last Login</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var employee in Model)
+                        {
+                            <tr>
+                                <td class="text-center">
+                                    @if (employee.UseCustomImage && !string.IsNullOrEmpty(employee.ProfileImagePath))
+                                    {
+                                        <img src="@employee.ProfileImagePath" alt="Profile"
+                                             class="rounded-circle" style="width: 40px; height: 40px; object-fit: cover;">
+                                    }
+                                    else
+                                    {
+                                        <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center"
+                                             style="width: 40px; height: 40px; font-size: 18px; background-color: #@(employee.Id.GetHashCode().ToString("X").Substring(0, 6))">
+                                            @employee.FirstName?.Substring(0, 1)@employee.LastName?.Substring(0, 1)
+                                        </div>
+                                    }
+                                </td>
+                                <td>
+                                    <strong>@employee.FullName</strong><br>
+                                    <small class="text-muted">@@@employee.UserName</small>
+                                </td>
+                                <td>
+                                    <i class="bi bi-envelope"></i> @employee.Email<br>
+                                    @if (!string.IsNullOrEmpty(employee.PhoneNumber))
+                                    {
+                                        <small><i class="bi bi-telephone"></i> @employee.PhoneNumber</small>
+                                    }
+                                </td>
+                                <td>
+                                    @foreach (var role in employee.Roles)
+                                    {
+                                        <span class="badge bg-info text-dark d-block mb-1">@role</span>
+                                    }
+                                </td>
+                                <td>@employee.CreatedAt.ToString("MMM dd, yyyy")</td>
+                                <td>
+                                    @if (employee.LastLogin.HasValue)
+                                    {
+                                        <span>@employee.LastLogin.Value.ToString("MMM dd")</span>
+                                        <br>
+                                        <small class="text-muted">@employee.LastLogin.Value.ToString("hh:mm tt")</small>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">Never</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (employee.IsActive)
+                                    {
+                                        <span class="badge bg-success">Active</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">Inactive</span>
+                                    }
+                                </td>
+                                <td>
+                                    <div class="btn-group-vertical btn-group-sm" role="group">
+                                        <a asp-action="Details" asp-route-id="@employee.Id"
+                                           class="btn btn-outline-info" title="View Details">
+                                            <i class="bi bi-eye"></i>
+                                        </a>
+                                        <a asp-action="Edit" asp-route-id="@employee.Id"
+                                           class="btn btn-outline-warning" title="Edit">
+                                            <i class="bi bi-pencil"></i>
+                                        </a>
+                                        <button type="button" class="btn btn-outline-success"
+                                                onclick="toggleStatus('@employee.Id', '@employee.IsActive.ToString().ToLower()')"
+                                                title="Toggle Status">
+                                            <i class="bi bi-toggle-on"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-outline-danger"
+                                                onclick="confirmDelete('@employee.Id', '@employee.FullName')"
+                                                title="Delete">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+
+                @if (!Model.Any())
+                {
+                    <div class="text-center py-4">
+                        <i class="bi bi-emoji-frown" style="font-size: 3rem;"></i>
+                        <h5>No employees found</h5>
+                        <a asp-action="Create" class="btn btn-primary">Add your first employee</a>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <div class="card-footer">
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="text-muted">
+                    <i class="bi bi-info-circle"></i>
+                    Showing @Model.Count() of @ViewBag.TotalEmployees employees
+                </span>
+                <span class="text-muted">
+                    <i class="bi bi-clock"></i>
+                    Last Updated: @DateTime.Now.ToString("MMM dd, yyyy hh:mm tt")
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="deleteModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title">
+                    <i class="bi bi-exclamation-triangle"></i> Confirm Delete
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure you want to delete <strong id="deleteEmployeeName"></strong>?</p>
+                <p class="text-danger"><small>This action cannot be undone and will permanently remove the employee record.</small></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <form id="deleteForm" method="post" asp-action="Delete">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" id="deleteEmployeeId" />
+                    <button type="submit" class="btn btn-danger">Delete Permanently</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Toggle Status Form -->
+<form id="toggleStatusForm" method="post" asp-action="ToggleStatus" style="display: none;">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="id" id="toggleStatusId" />
+</form>
+
+@section Styles {
+    <style>
+        .card {
+            border: none;
+            border-radius: 10px;
+            transition: transform 0.2s;
+        }
+
+            .card:hover {
+                transform: translateY(-2px);
+            }
+
+        .card-header {
+            border-radius: 10px 10px 0 0 !important;
+        }
+
+        .btn-group-vertical {
+            gap: 2px;
+        }
+
+        .table td {
+            vertical-align: middle;
+        }
+
+        .badge {
+            padding: 0.5em 0.8em;
+        }
+
+        /* Statistics cards */
+        .bg-primary {
+            background: linear-gradient(45deg, #007bff, #0056b3) !important;
+        }
+
+        .bg-success {
+            background: linear-gradient(45deg, #28a745, #1e7e34) !important;
+        }
+
+        .bg-warning {
+            background: linear-gradient(45deg, #ffc107, #d39e00) !important;
+        }
+
+        .bg-info {
+            background: linear-gradient(45deg, #17a2b8, #117a8b) !important;
+        }
+
+        /* Profile initials background colors */
+        [class*="bg-profile-"] {
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+}
+
+@section Scripts {
+    <script>
+        var deleteModal;
+
+        $(document).ready(function() {
+            deleteModal = new bootstrap.Modal(document.getElementById('deleteModal'));
+
+            // Auto-hide alerts after 5 seconds
+            setTimeout(function() {
+                $('.alert').fadeOut('slow');
+            }, 5000);
+
+            // Refresh stats every 30 seconds (optional)
+            setInterval(refreshStats, 30000);
+        });
+
+        function confirmDelete(id, fullName) {
+            $('#deleteEmployeeId').val(id);
+            $('#deleteEmployeeName').text(fullName);
+            deleteModal.show();
+        }
+
+        function toggleStatus(id, isActive) {
+            var status = isActive === 'true' ? 'deactivate' : 'activate';
+            if (confirm(`Are you sure you want to ${status} this employee?`)) {
+                $('#toggleStatusId').val(id);
+                $('#toggleStatusForm').submit();
+            }
+        }
+
+        function refreshStats() {
+            $.get('@Url.Action("GetEmployeeStats")', function(data) {
+                // Update statistics cards dynamically
+                $('.bg-primary h2').text(data.total);
+                $('.bg-success h2').text(data.active);
+                $('.bg-warning h2').text(data.inactive);
+                $('.bg-info h2').text(data.newThisMonth);
+            });
+        }
+    </script>
+}

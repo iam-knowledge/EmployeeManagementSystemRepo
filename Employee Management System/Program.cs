@@ -19,7 +19,7 @@ namespace Employee_Management_System
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
-           //builder.Services.AddRazorPages();
+          
 
             builder.Services.AddDbContext<AppDbContext>(options =>
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
